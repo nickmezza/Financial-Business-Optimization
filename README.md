@@ -51,6 +51,10 @@ Microsoft Excel Solver was used to develop and evaluate four business optimizati
 - `Financial_Business_Optimization.xlsx` — Executive summary, financial models, facility location model, and supporting Solver reports.
 - `Visualizations/` — Executive summary and financial performance visualizations.
 
+## Excel Workbook
+
+[Download the Financial Business Optimization Model](Financial_Business_Optimization.xlsx)
+
 ## Academic Context
 
 This project was adapted from coursework completed in Business Decision Analytics under Uncertainty at Rutgers University. The production planning model is based on a course-provided template developed by Janos D. Pinter, MSIS Department, Rutgers University. All financial and operational data are hypothetical and used for educational modeling purposes.
